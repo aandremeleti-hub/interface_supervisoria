@@ -1,0 +1,203 @@
+.right-sidebar {
+    display: flex;
+    flex-direction: column;
+    gap: 12.5px;
+    width: 272px;
+    height: 100%;
+}
+
+.right-sidebar-title {
+    font-family: var(--h1-font-family);
+    font-size: var(--h1-font-size);
+    font-weight: var(--h1-font-weight);
+    line-height: var(--h1-line-height);
+    color: var(--primary-2);
+}
+
+/* Proporção de Estados */
+.right-sidebar-proportion {
+    background-color: var(--primary-12);
+    border-radius: 4px;
+    padding: 11px;
+    height: 426px;
+    display: flex;
+    flex-direction: column;
+}
+
+.right-sidebar-donut {
+    position: relative;
+    width: 169px;
+    height: 169px;
+    margin: 43px auto 0;
+}
+
+.right-sidebar-donut-svg {
+    width: 100%;
+    height: 100%;
+    transform: rotate(-90deg);
+}
+
+.right-sidebar-donut-center {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.right-sidebar-donut-value {
+    font-family: var(--program-title-font-family);
+    font-size: var(--program-title-font-size);
+    font-weight: var(--program-title-font-weight);
+    line-height: var(--program-title-line-height);
+    color: var(--primary-2);
+}
+
+.right-sidebar-donut-label {
+    font-family: var(--h2-font-family);
+    font-size: var(--h2-font-size);
+    font-weight: var(--h2-font-weight);
+    line-height: var(--h2-line-height);
+    color: var(--primary-6);
+}
+
+.right-sidebar-legend {
+    margin-top: 43px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.right-sidebar-legend-item {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.right-sidebar-legend-icon {
+    width: 12px;
+    height: 12px;
+    border-radius: 2px;
+    flex-shrink: 0;
+}
+
+.right-sidebar-legend-text {
+    font-family: var(--h2-font-family);
+    font-size: var(--h2-font-size);
+    font-weight: var(--h2-font-weight);
+    line-height: var(--h2-line-height);
+    color: var(--primary-2);
+    flex: 1;
+}
+
+.right-sidebar-legend-value {
+    font-family: var(--h2-font-family);
+    font-size: var(--h2-font-size);
+    font-weight: var(--h2-font-weight);
+    line-height: var(--h2-line-height);
+    color: var(--primary-2);
+}
+
+.right-sidebar-availability {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-top: 12px;
+}
+
+.right-sidebar-availability-text {
+    font-family: var(--h1-font-family);
+    font-size: var(--h1-font-size);
+    font-weight: var(--h1-font-weight);
+    line-height: var(--h1-line-height);
+    color: var(--primary-2);
+}
+
+.right-sidebar-availability-value {
+    font-family: var(--h1-font-family);
+    font-size: var(--h1-font-size);
+    font-weight: var(--h1-font-weight);
+    line-height: var(--h1-line-height);
+    color: var(--primary-2);
+}
+
+/* Programa Ativo */
+.right-sidebar-active-program {
+    background-color: var(--primary-12);
+    border-radius: 4px;
+    padding: 13px;
+    height: 160px;
+    display: flex;
+    flex-direction: column;
+}
+
+.right-sidebar-buttons {
+    margin-top: 28px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.right-sidebar-buttons-row {
+    display: flex;
+    gap: 8px;
+}
+
+/* Ciclos por Programa */
+.right-sidebar-cycles {
+    background-color: var(--primary-12);
+    border-radius: 4px;
+    padding: 13px;
+    height: 178px;
+    display: flex;
+    flex-direction: column;
+}
+
+.right-sidebar-cycles-list {
+    margin-top: 21px;
+    display: flex;
+    flex-direction: column;
+    gap: 11px;
+}
+
+.right-sidebar-cycle-item {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.right-sidebar-cycle-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.right-sidebar-cycle-name {
+    font-family: var(--h1-font-family);
+    font-size: var(--h1-font-size);
+    font-weight: var(--h1-font-weight);
+    line-height: var(--h1-line-height);
+    color: var(--primary-2);
+}
+
+.right-sidebar-cycle-value {
+    font-family: var(--h1-font-family);
+    font-size: var(--h1-font-size);
+    font-weight: var(--h1-font-weight);
+    line-height: var(--h1-line-height);
+    color: var(--primary-2);
+}
+
+.right-sidebar-cycle-bar {
+    width: 100%;
+    height: 8px;
+    background-color: var(--primary-3);
+    border-radius: 4px;
+    overflow: hidden;
+}
+
+.right-sidebar-cycle-bar-fill {
+    height: 100%;
+}

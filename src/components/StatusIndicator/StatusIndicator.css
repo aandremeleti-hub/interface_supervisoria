@@ -1,0 +1,55 @@
+.status-indicator {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+}
+
+.status-indicator-container {
+    display: flex;
+    align-items: flex-start;
+    justify-content: center;
+    gap: 81px;
+}
+
+.status-indicator-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 24px;
+}
+
+.status-indicator-light {
+    width: 96px;
+    height: 96px;
+    border-radius: 50%;
+}
+
+.status-indicator-light--inactive {
+    background-color: rgba(30, 41, 57, 0.8);
+}
+
+.status-indicator-light--active-moving {
+    background-color: var(--primary-10);
+    box-shadow: 0 0 24px 8px rgba(0, 255, 100, 0.6);
+}
+
+.status-indicator-light--active-home {
+    background-color: var(--primary-19);
+    box-shadow: 0 0 24px 8px rgba(0, 211, 243, 0.6);
+}
+
+.status-indicator-light--active-sleep {
+    background-color: var(--primary-21);
+    box-shadow: 0 0 24px 8px rgba(81, 162, 255, 0.6);
+}
+
+.status-indicator-label {
+    font-family: var(--status-font-family);
+    font-size: var(--status-font-size);
+    font-weight: var(--status-font-weight);
+    line-height: var(--status-line-height);
+    letter-spacing: var(--status-letter-spacing);
+    color: var(--primary-2);
+    text-align: center;
+}

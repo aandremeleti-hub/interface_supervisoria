@@ -1,0 +1,22 @@
+.ramp-button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 8px 12px;
+    width: 119px;
+    height: 36px;
+    border-radius: 4px;
+    background-color: rgba(30, 41, 57, 0.5);
+    font-family: var(--h1-semibold-font-family);
+    font-size: var(--h1-semibold-font-size);
+    font-weight: var(--h1-semibold-font-weight);
+    line-height: var(--h1-semibold-line-height);
+    color: var(--primary-6);
+    cursor: pointer;
+    border: none;
+}
+
+.ramp-button--active {
+    background-color: var(--primary-19);
+    color: var(--primary-24);
+}

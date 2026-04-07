@@ -1,0 +1,183 @@
+.production-chart {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    width: 100%;
+}
+
+.production-chart-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+}
+
+.production-chart-title {
+    font-family: var(--title-production-font-family);
+    font-size: var(--title-production-font-size);
+    font-weight: var(--title-production-font-weight);
+    line-height: var(--title-production-line-height);
+    color: var(--primary-2);
+}
+
+.production-chart-rate {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+}
+
+.production-chart-rate-value {
+    font-family: var(--program-title-font-family);
+    font-size: var(--program-title-font-size);
+    font-weight: var(--program-title-font-weight);
+    line-height: var(--program-title-line-height);
+    color: var(--primary-2);
+}
+
+.production-chart-rate-unit {
+    font-family: var(--h2-font-family);
+    font-size: var(--h2-font-size);
+    font-weight: var(--h2-font-weight);
+    line-height: var(--h2-line-height);
+    color: var(--primary-6);
+}
+
+.production-chart-graph {
+    position: relative;
+    display: flex;
+    gap: 16px;
+    width: 100%;
+    height: 224px;
+}
+
+.production-chart-y-axis {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    position: relative;
+    width: 60px;
+}
+
+.production-chart-y-label {
+    position: absolute;
+    top: 50%;
+    left: 0;
+    transform: translateY(-50%) rotate(-90deg);
+    font-family: var(--h2-font-family);
+    font-size: var(--h2-font-size);
+    color: var(--primary-6);
+    white-space: nowrap;
+}
+
+.production-chart-y-ticks {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    height: 184px;
+    margin-top: 5px;
+}
+
+.production-chart-y-ticks span {
+    font-family: var(--h2-font-family);
+    font-size: var(--h2-font-size);
+    color: var(--primary-6);
+}
+
+.production-chart-grid {
+    position: relative;
+    flex: 1;
+    height: 184px;
+    margin-top: 5px;
+}
+
+.production-chart-grid-lines {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.production-chart-grid-line {
+    width: 100%;
+    height: 1px;
+    background-color: rgba(30, 41, 57, 0.5);
+}
+
+.production-chart-target-line {
+    position: absolute;
+    left: 0;
+    width: 100%;
+    height: 2px;
+    background-image: repeating-linear-gradient(
+        to right,
+        var(--primary-10) 0,
+        var(--primary-10) 4px,
+        transparent 4px,
+        transparent 8px
+    );
+}
+
+.production-chart-data-points {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+}
+
+.production-chart-point {
+    position: absolute;
+    width: 6px;
+    height: 6px;
+    background-color: var(--primary-19);
+    border-radius: 50%;
+    transform: translate(-50%, 50%);
+}
+
+.production-chart-line-svg {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+}
+
+.production-chart-x-axis {
+    display: flex;
+    justify-content: space-between;
+    padding-left: 76px;
+    margin-top: 4px;
+}
+
+.production-chart-x-label {
+    font-family: var(--h2-font-family);
+    font-size: var(--h2-font-size);
+    color: var(--primary-6);
+}
+
+.production-chart-footer {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.production-chart-footer-text {
+    font-family: var(--h1-font-family);
+    font-size: var(--h1-font-size);
+    font-weight: var(--h1-font-weight);
+    line-height: var(--h1-line-height);
+    color: var(--primary-2);
+}
+
+.production-chart-footer-time {
+    font-family: var(--h0-font-family);
+    font-size: var(--h0-font-size);
+    font-weight: var(--h0-font-weight);
+    line-height: var(--h0-line-height);
+    letter-spacing: var(--h0-letter-spacing);
+    color: var(--primary-2);
+}

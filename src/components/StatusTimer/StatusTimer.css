@@ -1,0 +1,28 @@
+.status-timer {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    margin-top: 39px;
+}
+
+.status-timer-text {
+    font-family: var(--title-font-family);
+    font-size: var(--title-font-size);
+    font-weight: var(--title-font-weight);
+    line-height: var(--title-line-height);
+    letter-spacing: var(--title-letter-spacing);
+    text-align: center;
+}
+
+.status-timer-text--moving {
+    color: var(--primary-10);
+}
+
+.status-timer-text--home {
+    color: var(--primary-19);
+}
+
+.status-timer-text--sleep {
+    color: var(--primary-21);
+}

@@ -11,5 +11,114 @@ img {
   display: block;
 }
 
-:root{
+:root {
+  /* Cores — Alert */
+  --alert-green: #00C950;
+
+  /* Cores — Primary */
+  --primary-1: #22D3EE;
+  --primary-2: #D1D5DC;
+  --primary-3: #1E2939;
+  --primary-4: #6B7280;
+  --primary-5: #53EAFD;
+  --primary-6: #6A7282;
+  --primary-7: #1F2937;
+  --primary-8: #9CA3AF;
+  --primary-9: #99A1AF;
+  --primary-10: #00C950;
+  --primary-11: #0A0E1A;
+  --primary-12: #0D1117;
+  --primary-13: #1E2939;
+  --primary-14: #C10007;
+  --primary-15: #CA3500;
+  --primary-16: #FF8904;
+  --primary-17: #51A2FF;
+  --primary-18: #FFFFFF;
+  --primary-19: #00D3F3;
+  --primary-20: #05DF72;
+  --primary-21: #51A2FF;
+  --primary-22: #555555;
+  --primary-23: #FFB86A;
+  --primary-24: #000000;
+  --primary-25: #007595;
+  --primary-27: #00C950;
+  --primary-28: #0A0E1A;
+  --primary-29: #104E64;
+  --primary-30: #104E64;
+  --primary-31: #12171F;
+  --primary-34: #3880D3;
+  --primary-35: #6A5A1E;
+  --primary-36: #8EC5FF;
+  --primary-38: #B3A8BA;
+  --primary-39: #C10007;
+  --primary-40: #CA3500;
+  --primary-41: #CEFAFE;
+  --primary-42: #DAB2FF;
+  --primary-43: #DD882B;
+  --primary-44: #FDC700;
+  --primary-45: #FFA2A2;
+  --primary-46: #FFFFFF;
+
+  /* Tipografia — H1 */
+  --h1-font-family: "Inter";
+  --h1-font-size: 14px;
+  --h1-font-weight: 500;
+  --h1-line-height: 20px;
+
+  /* Tipografia — h2 */
+  --h2-font-family: "Inter";
+  --h2-font-size: 12px;
+  --h2-font-weight: 400;
+  --h2-line-height: 16px;
+
+  /* Tipografia — Time */
+  --time-font-family: "Consolas";
+  --time-font-size: 12px;
+  --time-font-weight: 400;
+  --time-line-height: 16px;
+
+  /* Tipografia — h3 */
+  --h3-font-family: "Inter";
+  --h3-font-size: 12px;
+  --h3-font-weight: 400;
+  --h3-line-height: 19.5px;
+
+  /* Tipografia — h0 */
+  --h0-font-family: "Inter";
+  --h0-font-size: 18px;
+  --h0-font-weight: 600;
+  --h0-line-height: 28px;
+  --h0-letter-spacing: 0.45px;
+
+  /* Tipografia — h1-semibold */
+  --h1-semibold-font-family: "Inter";
+  --h1-semibold-font-size: 14px;
+  --h1-semibold-font-weight: 600;
+  --h1-semibold-line-height: 20px;
+
+  /* Tipografia — Status */
+  --status-font-family: "Inter";
+  --status-font-size: 24px;
+  --status-font-weight: 700;
+  --status-line-height: 32px;
+  --status-letter-spacing: 0.6px;
+
+  /* Tipografia — Title */
+  --title-font-family: "Inter";
+  --title-font-size: 48px;
+  --title-font-weight: 700;
+  --title-line-height: 48px;
+  --title-letter-spacing: 1.2px;
+
+  /* Tipografia — Title-production */
+  --title-production-font-family: "Inter";
+  --title-production-font-size: 16px;
+  --title-production-font-weight: 600;
+  --title-production-line-height: 24px;
+
+  /* Tipografia — program-title */
+  --program-title-font-family: "Inter";
+  --program-title-font-size: 30px;
+  --program-title-font-weight: 700;
+  --program-title-line-height: 36px;
 }

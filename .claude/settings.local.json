@@ -1,0 +1,16 @@
+{
+  "permissions": {
+    "allow": [
+      "mcp__figma__get_design_context",
+      "Bash(python3 -c \" import json with open\\(r'C:\\\\Users\\\\Andre\\\\.claude\\\\projects\\\\C--Users-Andre-Documents-Andr--InterfaceRobo-interface-supervisoria\\\\861396bf-317c-47e7-87d5-42c846e9290f\\\\tool-results\\\\call_55526932884b48ca80aa056f.json', 'r'\\) as f: data = json.load\\(f\\) for item in data: if item.get\\('type'\\) == 'text': print\\(item['text']\\) \")",
+      "Bash(node -e ':*)",
+      "Bash(node:*)",
+      "Bash(python:*)",
+      "Bash(python3:*)",
+      "Bash(export LANG=en_US.UTF-8)",
+      "Bash(mkdir -p \"C:/Users/Andre/Documents/Andr\\\\u00e9/InterfaceRobo/interface_supervisoria/task-results\")",
+      "Bash(cp \"C:/Users/Andre/Documents/Andre/InterfaceRobo/interface_supervisoria/task-results/industrial-control-complete.jsx\" \"C:/Users/Andre/Documents/Andr\\\\u00e9/InterfaceRobo/interface_supervisoria/task-results/industrial-control-complete.jsx\")",
+      "mcp__figma__get_screenshot"
+    ]
+  }
+}

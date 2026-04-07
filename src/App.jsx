@@ -1,20 +1,7 @@
-import { BrowserRouter, Routes, Route } from 'react-router-dom'
-
+import { Dashboard } from './components/layout/Dashboard/Dashboard'
 
 function App() {
-
-  return (
-
-    <BrowserRouter>
-    <ScrollToTop />
-      <Routes>
-        <Route path='' element />
-        
-      </Routes>
-    </BrowserRouter>
-
-  )
-
+  return <Dashboard />
 }
 
 export default App

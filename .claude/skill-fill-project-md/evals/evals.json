@@ -1,0 +1,23 @@
+{
+  "skill_name": "skill-fill-project-md",
+  "evals": [
+    {
+      "id": 0,
+      "prompt": "Quero preencher o claude-project.md do meu projeto. Tenho o Figma aberto. É uma landing page para uma clínica veterinária com: hero com imagem de fundo + texto + botão CTA, seção de serviços com 4 cards (ícone + título + descrição), seção de depoimentos com 3 cards lado a lado, FAQ em accordion, e footer com links. No mobile, o grid de serviços vira 2 colunas no tablet e 1 no mobile, os depoimentos viram 1 coluna, e o navbar vira hamburger abaixo de 1024px. Os cards de serviços aumentam levemente no hover. Pode me guiar bloco a bloco?",
+      "expected_output": "A skill deve guiar o usuário bloco a bloco: (1) identificar componentes reutilizáveis específicos do projeto (ServiceCard com props icon/title/description, TestimonialCard com props photo/name/text, FAQItem com props question/answer) sem repetir Button genérico como novidade; (2) mapear interações (accordion abre um item por vez, hamburger no mobile) sem repetir regras globais de hover com scale e transition; (3) documentar responsividade específica (grid 4 cards → 2 tablet → 1 mobile, depoimentos 3 → 1 mobile, hamburger < 1024px) sem repetir max-width em imagens; (4) levantar restrições críticas. Resultado final: conteúdo do claude-project.md preenchido, sem repetir regras já cobertas pelo CLAUDE.md global.",
+      "files": []
+    },
+    {
+      "id": 1,
+      "prompt": "Me ajude a definir os componentes reutilizáveis do projeto. É um site de consultoria financeira. Tenho um botão que aparece em 3 estilos diferentes: primário com fundo verde, secundário com borda verde e texto verde, e um terceiro estilo que é só texto com sublinhado (ghost). Também tenho cards de serviços com ícone, título e descrição, e um modal de contato que abre ao clicar em qualquer botão CTA da página. Quero registrar esses componentes no claude-project.md.",
+      "expected_output": "A skill deve identificar: (1) Button com variante 'ghost' como específica deste projeto (além de primary/secondary que são globais), documentando que ghost = texto sublinhado sem fundo ou borda; (2) ServiceCard com props icon, title, description como componente do projeto; (3) ContactModal como componente específico, perguntando sobre suas props e conteúdo. Não deve repetir que Button usa variant prop, que variantes usam className condicional, nem regras genéricas de componentes do CLAUDE.md global.",
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "Preciso registrar as restrições críticas do meu projeto no claude-project.md. É um site médico. Minhas preocupações são: (1) a composição da hero não pode ser alterada — o texto deve ficar à esquerda e a imagem à direita, não pode ser invertido; (2) a seção de especialidades deve ter exatamente 6 cards, nem mais nem menos; (3) a faixa de logos de parceiros não deve virar carrossel, deve permanecer como scroll horizontal no mobile; (4) os ícones das especialidades devem vir de arquivos SVG locais, não de URLs temporárias do Figma MCP. Me ajude a preencher esse bloco.",
+      "expected_output": "A skill deve capturar as 4 restrições como instruções objetivas e acionáveis para geração de código: (1) hero-content: text-left + image-right, não inverter em nenhum breakpoint; (2) especialidades: gerar exatamente 6 cards, não adicionar nem remover; (3) logos parceiros: no mobile usar overflow-x: scroll, não converter para carrossel com JS; (4) ícones: importar de src/assets/icons/ como arquivos SVG locais, nunca usar URL localhost do MCP. Não deve adicionar regras genéricas como 'não usar inline styles' (já global).",
+      "files": []
+    }
+  ]
+}

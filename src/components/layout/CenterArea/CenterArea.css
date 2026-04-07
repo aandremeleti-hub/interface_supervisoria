@@ -1,0 +1,27 @@
+.center-area {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    width: 908px;
+    height: 100%;
+}
+
+.center-area-status {
+    background-color: var(--primary-12);
+    border-radius: 4px;
+    padding: 30px 44px;
+    height: 364px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.center-area-chart {
+    background-color: var(--primary-12);
+    border-radius: 4px;
+    padding: 30px;
+    height: 377px;
+    display: flex;
+    flex-direction: column;
+}
