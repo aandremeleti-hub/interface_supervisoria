@@ -22,12 +22,15 @@
     height: 314px;
     display: flex;
     flex-direction: column;
+    flex-shrink: 0;
 }
 
 .left-sidebar-feed-content {
-    margin-top: 29px;
     overflow-y: auto;
     flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
 }
 
 /* Alertas */
@@ -35,9 +38,10 @@
     background-color: var(--primary-12);
     border-radius: 4px;
     padding: 13px;
-    height: 327px;
+    min-height: 327px;
     display: flex;
     flex-direction: column;
+    flex-shrink: 0;
 }
 
 .left-sidebar-alerts-header {
@@ -61,7 +65,6 @@
 }
 
 .left-sidebar-alerts-content {
-    margin-top: 35px;
     display: flex;
     flex-direction: column;
     gap: 8px;
@@ -74,9 +77,11 @@
     background-color: var(--primary-12);
     border-radius: 4px;
     padding: 13px;
-    height: 132px;
     display: flex;
     flex-direction: column;
+    flex: 1;          /* ocupa o espaço que sobrar */
+    min-height: 0;    /* permite encolher além do conteúdo */
+    justify-content: space-between;
 }
 
 .left-sidebar-progress-header {
@@ -96,7 +101,6 @@
 .left-sidebar-progress-time {
     display: flex;
     justify-content: space-between;
-    margin-top: 21px;
 }
 
 .left-sidebar-progress-time-start,
@@ -113,7 +117,6 @@
     height: 12px;
     background-color: var(--primary-3);
     border-radius: 4px;
-    margin-top: 14px;
     overflow: hidden;
 }
 
@@ -123,7 +126,6 @@
 }
 
 .left-sidebar-progress-text {
-    margin-top: 14px;
     font-family: var(--h2-font-family);
     font-size: var(--h2-font-size);
     font-weight: var(--h2-font-weight);

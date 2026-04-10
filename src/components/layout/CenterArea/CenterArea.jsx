@@ -4,7 +4,7 @@ import { StatusIndicator } from '../../StatusIndicator/StatusIndicator'
 import { StatusTimer } from '../../StatusTimer/StatusTimer'
 import { ProductionChart } from '../../ProductionChart/ProductionChart'
 
-export const CenterArea = () => {
+export const CenterArea = ({rampStatus}) => {
     const [activeStatus] = useState('moving')
 
     const statusText = {
@@ -34,9 +34,7 @@ export const CenterArea = () => {
 
             <div className="center-area-chart">
                 <ProductionChart
-                    data={chartData}
-                    targetRate={14}
-                    currentRate={18}
+                    rampStatus={rampStatus}
                 />
             </div>
         </main>
